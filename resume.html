@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Eric Giles | Résumé</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            background: #0d0d0d;
+            color: #f5f5f5;
+            font-family: Georgia, "Times New Roman", serif;
+        }
+
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(8, 8, 8, 0.97);
+            padding: 18px 10px;
+            text-align: center;
+            border-bottom: 1px solid #333;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #d4af37;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 70px 20px;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: clamp(42px, 8vw, 70px);
+            margin: 0 0 10px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #d4af37;
+            font-size: clamp(18px, 4vw, 25px);
+            margin-bottom: 60px;
+        }
+
+        h2 {
+            color: #d4af37;
+            font-size: 32px;
+            border-bottom: 1px solid #444;
+            padding-bottom: 12px;
+            margin-top: 60px;
+            margin-bottom: 30px;
+        }
+
+        .intro {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 50px;
+            color: #ccc;
+            font-family: Arial, sans-serif;
+            font-size: 17px;
+            line-height: 1.7;
+        }
+
+        .table-wrapper {
+            width: 100%;
+            overflow-x: auto;
+            border: 1px solid #333;
+            border-radius: 8px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 750px;
+            background: #151515;
+        }
+
+        th {
+            background: #222;
+            color: #d4af37;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            padding: 16px;
+            text-align: left;
+        }
+
+        td {
+            padding: 17px 16px;
+            border-top: 1px solid #333;
+            font-family: Arial, sans-serif;
+            color: #ddd;
+            line-height: 1.5;
+            vertical-align: top;
+        }
+
+        tr:hover {
+            background: #1d1d1d;
+        }
+
+        .production {
+            color: white;
+            font-weight: bold;
+        }
+
+        .year {
+            color: #d4af37;
+            font-weight: bold;
+            white-space: nowrap;
+        }
+
+        .section-note {
+            color: #aaa;
+            font-family: Arial, sans-serif;
+            margin-top: 20px;
+            font-size: 14px;
+        }
+
+        .back {
+            display: block;
+            width: fit-content;
+            margin: 55px auto 0;
+            padding: 14px 28px;
+            background: #d4af37;
+            color: #111;
+            text-decoration: none;
+            font-family: Arial, sans-serif;
+            font-weight: bold;
+            border-radius: 4px;
+        }
+
+        .back:hover {
+            background: #f0cf55;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #050505;
+            color: #777;
+            font-family: Arial, sans-serif;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 6px;
+            }
+
+            .container {
+                padding: 50px 12px;
+            }
+
+            h2 {
+                font-size: 27px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <a href="index.html">HOME</a>
+    <a href="index.html#about">ABOUT</a>
+    <a href="index.html#performances">PERFORMANCES</a>
+    <a href="index.html#media">MEDIA</a>
+    <a href="resume.html">RÉSUMÉ</a>
+    <a href="index.html#contact">CONTACT</a>
+</nav>
+
+<div class="container">
+
+    <h1>Eric Giles</h1>
+
+    <div class="subtitle">
+        Baritone • Opera • Musical Theater
+    </div>
+
+    <div class="intro">
+        Eric Giles is a baritone performer with experience in opera,
+        classical concert repertoire, choral performance, and musical theater.
+        His performance credits span more than two decades and include
+        solo, ensemble, and featured roles.
+    </div>
+
+    <h2>Production / Work</h2>
+
+    <div class="table-wrapper">
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Production / Work</th>
+                    <th>Role</th>
+                    <th>Company / Venue</th>
+                    <th>Year</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td class="production">Requiem (Mozart)</td>
+                    <td>Bass Soloist</td>
+                    <td>WPUNJ</td>
+                    <td class="year">2003</td>
+                </tr>
+
+                <tr>
+                    <td class="production">Requiem (Fauré)</td>
+                    <td>Baritone Soloist</td>
+                    <td>WPUNJ</td>
+                    <td class="year">2003</td>
+                </tr>
+
+                <tr>
+                    <td class="production">Mass in G (Schubert)</td>
+                    <td>Bass Soloist</td>
+                    <td>WPUNJ</td>
+                    <td class="year">2004</td>
+                </tr>
+
+                <tr>
+                    <td class="production">Dona Nobis Pacem (Williams)</td>
+                    <td>Baritone Soloist</td>
+                    <td>WPUNJ</td>
+                    <td class="year">2004</td>
+                </tr>
+
+                <tr>
+                    <td class="production">Messiah (Handel)</td>
+                    <td>Bass Soloist</td>
+                    <td>WPUNJ</td>
+                    <td class="year">2005</td>
+                </tr>
+
+                <tr>
+                    <td class="production">Candlelight Processional</td>
+                    <td>Mass Choir</td>
+                    <td>America Gardens Theatre</td>
+                    <td class="year">2005</td>
+                </tr>
+
+                <tr>
+                    <td class="production">Don Giovanni (Mozart)</td>
+                    <td>Chorus</td>
+                    <td>Orlando Opera Company</td>
+                    <td class="year">2007</td>
+                </tr>
+
+                <tr>
+                    <td class="production">Die Fledermaus (Strauss)</td>
+                    <td>Chorus</td>
+                    <td>Orlando Opera Company</td>
+                    <td class="year">2007</td>
+                </tr>
+
+                <tr>
+                    <td class="production">Turandot (Puccini)</td>
+                    <td>Chorus</td>
+                    <td>Orlando Opera Company</td>
+                    <td class="year">2008</td>
+                </tr>
+
+                <tr>
+                    <td class="production">Il Trovatore (Verdi)</td>
+                    <td>Chorus</td>
+                    <td>Orlando Opera Company</td>
+                    <td class="year">2008</td>
+                </tr>
+
+                <tr>
+                    <td class="production">La Cenerentola (Rossini)</td>
+                    <td>Chorus</td>
+                    <td>Orlando Opera Company</td>
+                    <td class="year">2009</td>
+                </tr>
+
+                <tr>
+                    <td class="production">Cavalleria Rusticana (Mascagni)</td>
+                    <td>Chorus / Alfio (Cover)</td>
+                    <td>Orlando Opera Company</td>
+                    <td class="year">2009</td>
+                </tr>
+
+                <tr>
+                    <td class="production">Carmen (Bizet)</td>
+                    <td>Chorus / Morales (Cover)</td>
+                    <td>Mad Cow Theatre</td>
+                    <td class="year">2010</td>
+                </tr>
+
+                <tr>
+                    <td class="production">Porgy and Bess (Gershwin)</td>
+                    <td>Chorus / Jake (Cover)</td>
+                    <td>Mad Cow Theatre</td>
+                    <td class="year">2010</td>
+                </tr>
+
+                <tr>
+                    <td class="production">Smokey Joe's Cafe (Lieber & Stoller)</td>
+                    <td>Featured Performer</td>
+                    <td>IceHouse Theater</td>
+                    <td class="year">2011</td>
+                </tr>
+
+                <tr>
+                    <td class="production">Joy to the World (Various)</td>
+                    <td>Chorus</td>
+                    <td>Jenny Oaks Baker</td>
+                    <td class="year">2025</td>
+                </tr>
+
+                <tr>
+                    <td class="production">Love's Pure Light (Various)</td>
+                    <td>Chorus / Soloist</td>
+                    <td>The Woodlands Chorale</td>
+                    <td class="year">2025</td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <p class="section-note">
+        Selected performance credits. Additional repertoire and performance
+        history available upon request.
+    </p>
+
+    <a href="index.html" class="back">
+        ← Return Home
+    </a>
+
+</div>
+
+<footer>
+    © 2026 Eric Giles • Baritone • Opera • Musical Theater
+</footer>
+
+</body>
+</html>
