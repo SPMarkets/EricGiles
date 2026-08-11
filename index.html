@@ -4,112 +4,295 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Eric Giles | Baritone</title>
+    <title>Eric Giles | Baritone • Opera • Musical Theater</title>
 
     <style>
+        * {
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
         body {
             margin: 0;
-            font-family: Georgia, serif;
-            background: #111;
-            color: white;
+            font-family: Georgia, "Times New Roman", serif;
+            background: #0d0d0d;
+            color: #f5f5f5;
+        }
+
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(10, 10, 10, 0.95);
+            padding: 18px;
             text-align: center;
+            border-bottom: 1px solid #333;
         }
 
-        header {
-            padding: 80px 20px;
-            background: linear-gradient(135deg, #111, #333);
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 12px;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
         }
 
-        h1 {
-            font-size: 56px;
-            margin-bottom: 10px;
-        }
-
-        h2 {
-            font-weight: normal;
+        nav a:hover {
             color: #d4af37;
         }
 
-        p {
-            font-size: 18px;
-            line-height: 1.7;
+        .hero {
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 40px 20px;
+            background:
+                radial-gradient(circle at center, #333 0%, #111 55%, #050505 100%);
         }
 
-        section {
-            padding: 50px 20px;
+        .hero-content {
             max-width: 900px;
-            margin: auto;
+        }
+
+        .hero h1 {
+            font-size: clamp(48px, 10vw, 90px);
+            margin: 0;
+            letter-spacing: 3px;
+        }
+
+        .gold {
+            color: #d4af37;
+        }
+
+        .hero h2 {
+            font-size: clamp(20px, 4vw, 32px);
+            font-weight: normal;
+            margin: 15px 0;
+            color: #d4af37;
+        }
+
+        .hero p {
+            font-family: Arial, sans-serif;
+            font-size: 18px;
+            color: #ccc;
         }
 
         .button {
             display: inline-block;
-            margin-top: 20px;
+            margin-top: 25px;
             padding: 14px 28px;
             background: #d4af37;
             color: #111;
             text-decoration: none;
+            border-radius: 4px;
+            font-family: Arial, sans-serif;
             font-weight: bold;
-            border-radius: 5px;
+        }
+
+        .button:hover {
+            background: #f0cf55;
+        }
+
+        section {
+            padding: 80px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        section h2 {
+            text-align: center;
+            font-size: 38px;
+            margin-bottom: 35px;
+            color: #d4af37;
+        }
+
+        .about {
+            text-align: center;
+            max-width: 750px;
+            margin: auto;
+        }
+
+        .about p {
+            font-family: Arial, sans-serif;
+            color: #ccc;
+            font-size: 18px;
+            line-height: 1.8;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #191919;
+            padding: 30px;
+            text-align: center;
+            border: 1px solid #333;
+            border-radius: 8px;
+        }
+
+        .card h3 {
+            color: #d4af37;
+        }
+
+        .card p {
+            font-family: Arial, sans-serif;
+            color: #bbb;
+            line-height: 1.6;
+        }
+
+        #contact {
+            text-align: center;
+            background: #151515;
+            max-width: none;
         }
 
         footer {
+            text-align: center;
             padding: 30px;
             background: #050505;
-            color: #aaa;
+            color: #777;
+            font-family: Arial, sans-serif;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 6px;
+            }
         }
     </style>
 </head>
 
 <body>
 
-<header>
-    <h1>Eric Giles</h1>
+<nav>
+    <a href="#about">ABOUT</a>
+    <a href="#performances">PERFORMANCES</a>
+    <a href="#media">MEDIA</a>
+    <a href="#contact">CONTACT</a>
+</nav>
 
-    <h2>Baritone • Opera • Musical Theater</h2>
+<header class="hero">
+    <div class="hero-content">
 
-    <p>
-        Classical singer, performer, and storyteller.
-    </p>
+        <h1>Eric <span class="gold">Giles</span></h1>
 
-    <a href="#contact" class="button">Contact Me</a>
+        <h2>Baritone • Opera • Musical Theater</h2>
+
+        <p>
+            Classical Singer • Performer • Storyteller
+        </p>
+
+        <a href="#about" class="button">
+            Explore My Music
+        </a>
+
+    </div>
 </header>
 
-<section>
-    <h2>About Me</h2>
+<section id="about">
 
-    <p>
-        Welcome to my official website. I am a baritone specializing
-        in opera, classical music, and musical theater.
-    </p>
+    <h2>About Eric</h2>
 
-    <p>
-        Explore my performances, musical experience, videos,
-        photographs, and upcoming appearances.
-    </p>
+    <div class="about">
+
+        <p>
+            Eric Giles is a baritone specializing in opera, classical music,
+            and musical theater. With a passion for bringing music to life,
+            Eric combines his classical training with a love of storytelling
+            and live performance.
+        </p>
+
+        <p>
+            From the concert stage to musical theater, his performances
+            celebrate the power of music to connect performers and audiences.
+        </p>
+
+    </div>
+
 </section>
 
-<section>
+<section id="performances">
+
     <h2>Performances</h2>
 
-    <p>
-        Opera • Classical Concerts • Musical Theater
-    </p>
+    <div class="cards">
+
+        <div class="card">
+            <h3>Opera</h3>
+            <p>
+                Operatic performances and ensemble work spanning
+                classical repertoire.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Classical Music</h3>
+            <p>
+                Choral and solo performances featuring major works
+                from the classical repertoire.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Musical Theater</h3>
+            <p>
+                Musical theater performances combining classical
+                vocal technique with dramatic storytelling.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="media">
+
+    <h2>Media</h2>
+
+    <div class="about">
+
+        <p>
+            Performance videos, recordings, photographs, and other
+            media will be featured here.
+        </p>
+
+        <a href="#" class="button">
+            Watch Performances
+        </a>
+
+    </div>
+
 </section>
 
 <section id="contact">
-    <h2>Contact</h2>
 
-    <p>
-        Interested in booking a performance or collaborating?
-    </p>
+    <h2>Let's Connect</h2>
 
-    <a href="mailto:Eric.Giles@icloud.com" class="button">
-        Email Me
-    </a>
+    <div class="about">
+
+        <p>
+            Interested in booking a performance, collaborating,
+            or simply connecting?
+        </p>
+
+        <a href="mailto:Eric.Giles@icloud.com" class="button">
+            Contact Eric
+        </a>
+
+    </div>
+
 </section>
 
 <footer>
-    © 2026 Eric Giles. All Rights Reserved.
+
+    © 2026 Eric Giles • Baritone • Opera • Musical Theater
+
 </footer>
 
 </body>
